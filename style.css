@@ -36,6 +36,7 @@ body {
     border: none;
     border-radius: 5px;
     margin: 5px;
+    text-decoration: none; /* Remove underline from <a> tag */
 }
 
 #run-button:hover, #download-button:hover {
@@ -45,10 +46,12 @@ body {
 #emoji-display {
     font-size: 100px; /* Large size for emoji */
     margin: 20px 0;
-    min-height: 100px; /* Ensure space even when empty */
+    width: 120px; /* Ensure square capture */
+    height: 120px; /* Ensure square capture */
     display: flex;
-    justify-content: center;
-    align-items: center;
+    justify-content: center; /* This should center horizontally */
+    align-items: center;    /* This should center vertically */
+    text-align: center;     /* Ensure text is centered horizontally */
 }
 
 #loading {
